@@ -8,11 +8,11 @@ msgstr "Esquema"
 
 msgctxt "field:production,drawing_image:"
 msgid "Drawing Image"
-msgstr "Imatge d'esquema"
+msgstr "Imagen del esquema"
 
 msgctxt "field:production,drawing_lines:"
 msgid "Drawing Positions"
-msgstr "Posicions d'esquema"
+msgstr "Posiciones del esquema"
 
 msgctxt "field:production.bom,drawing:"
 msgid "Drawing"
@@ -20,15 +20,15 @@ msgstr "Esquema"
 
 msgctxt "field:production.bom,drawing_image:"
 msgid "Drawing Image"
-msgstr "Imatge d'esquema"
+msgstr "Imagen del esquema"
 
 msgctxt "field:production.bom,drawing_lines:"
 msgid "Drawing Positions"
-msgstr "Posicions d'esquema"
+msgstr "Posiciones del esquema"
 
 msgctxt "field:production.bom.drawing.line,bom:"
 msgid "BOM"
-msgstr "Lista de material"
+msgstr "Lista de materiales"
 
 msgctxt "field:production.bom.drawing.line,create_date:"
 msgid "Create Date"
@@ -48,7 +48,7 @@ msgstr "Identificador"
 
 msgctxt "field:production.bom.drawing.line,position:"
 msgid "Drawing Position"
-msgstr "Posició d'esquema"
+msgstr "Posición del esquema"
 
 msgctxt "field:production.bom.drawing.line,product:"
 msgid "Product"
@@ -64,11 +64,11 @@ msgstr "Producto"
 
 msgctxt "field:production.bom.drawing.line,write_date:"
 msgid "Write Date"
-msgstr "Fecha modificación"
+msgstr "Fecha de modificación"
 
 msgctxt "field:production.bom.drawing.line,write_uid:"
 msgid "Write User"
-msgstr "Usuario modificación"
+msgstr "Usuario de modificación"
 
 msgctxt "field:production.drawing,active:"
 msgid "Active"
@@ -104,11 +104,11 @@ msgstr "Nombre"
 
 msgctxt "field:production.drawing,write_date:"
 msgid "Write Date"
-msgstr "Fecha modificación"
+msgstr "Fecha de modificación"
 
 msgctxt "field:production.drawing,write_uid:"
 msgid "Write User"
-msgstr "Usuario modificación"
+msgstr "Usuario de modificación"
 
 msgctxt "field:production.drawing.line,create_date:"
 msgid "Create Date"
@@ -128,7 +128,7 @@ msgstr "Lote"
 
 msgctxt "field:production.drawing.line,position:"
 msgid "Drawing Position"
-msgstr "Posició d'esquema"
+msgstr "Posición del esquema"
 
 msgctxt "field:production.drawing.line,product:"
 msgid "Product"
@@ -148,11 +148,11 @@ msgstr "Producto"
 
 msgctxt "field:production.drawing.line,write_date:"
 msgid "Write Date"
-msgstr "Fecha modificación"
+msgstr "Fecha de modificación"
 
 msgctxt "field:production.drawing.line,write_uid:"
 msgid "Write User"
-msgstr "Usuario modificación"
+msgstr "Usuario de modificación"
 
 msgctxt "field:production.drawing.position,create_date:"
 msgid "Create Date"
@@ -180,15 +180,15 @@ msgstr "Nombre"
 
 msgctxt "field:production.drawing.position,write_date:"
 msgid "Write Date"
-msgstr "Fecha modificación"
+msgstr "Fecha de modificación"
 
 msgctxt "field:production.drawing.position,write_uid:"
 msgid "Write User"
-msgstr "Usuario modificación"
+msgstr "Usuario de modificación"
 
 msgctxt "model:ir.action,name:act_production_bom_drawing_line"
 msgid "Production BOM Drawing Line"
-msgstr "Línia d'esquema de LdM"
+msgstr "Línea del esquema de la lista de materiales"
 
 msgctxt "model:ir.action,name:act_production_drawing"
 msgid "Production Drawing"
@@ -196,11 +196,11 @@ msgstr "Esquema de producción"
 
 msgctxt "model:ir.action,name:act_production_drawing_line"
 msgid "Production Drawing Line"
-msgstr "Línia d'esquema de producció"
+msgstr "Línea del esquema de producción"
 
 msgctxt "model:ir.action,name:act_production_drawing_position"
 msgid "Production Drawing Position"
-msgstr "Posición de esquema de producción"
+msgstr "Posición del esquema de producción"
 
 msgctxt "model:ir.ui.menu,name:menu_production_drawing"
 msgid "Drawings"
@@ -208,7 +208,7 @@ msgstr "Esquemas"
 
 msgctxt "model:production.bom.drawing.line,name:"
 msgid "Production BOM Drawing Line"
-msgstr "Línia d'esquema de LdM"
+msgstr "Línea del esquema de la lista de materiales"
 
 msgctxt "model:production.drawing,name:"
 msgid "Production Drawing"
@@ -216,15 +216,15 @@ msgstr "Esquema de producción"
 
 msgctxt "model:production.drawing.line,name:"
 msgid "Production Drawing Line"
-msgstr "Línia d'esquema de producció"
+msgstr "Línea del esquema de producción"
 
 msgctxt "model:production.drawing.position,name:"
 msgid "Production Drawing Position"
-msgstr "Posición de esquema de producción"
+msgstr "Posición del esquema de producción"
 
 msgctxt "view:production.bom.drawing.line:"
 msgid "Production BOM Drawing Line"
-msgstr "Línia d'esquema de LdM"
+msgstr "Línea del esquema de la lista de materiales"
 
 msgctxt "view:production.bom:"
 msgid "Drawing"
@@ -232,11 +232,11 @@ msgstr "Esquema"
 
 msgctxt "view:production.drawing.line:"
 msgid "Production Drawing Line"
-msgstr "Línia d'esquema de producció"
+msgstr "Línea del esquema de producción"
 
 msgctxt "view:production.drawing.position:"
 msgid "Production Drawing Position"
-msgstr "Posición de esquema de producción"
+msgstr "Posición del esquema de producción"
 
 msgctxt "view:production.drawing:"
 msgid "Production Drawing"
