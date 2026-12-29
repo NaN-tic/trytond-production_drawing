@@ -56,3 +56,19 @@ class BOMDrawingLine(ModelSQL, ModelView):
 
     def get_drawing(self, name):
         return self.bom.drawing.id if self.bom.drawing else None
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.product:
+            parts.append(self.product.rec_name)
+        if self.bom:
+            parts.append(self.bom.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('product.rec_name', *clause[1:]),
+            ('bom.rec_name', *clause[1:]),
+            ]
