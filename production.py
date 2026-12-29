@@ -95,3 +95,19 @@ class ProductionDrawingLine(ModelSQL, ModelView):
 
     def get_valid_lots(self, name):
         return [x.lot.id for x in self.production.inputs if x.lot]
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.product:
+            parts.append(self.product.rec_name)
+        if self.production:
+            parts.append(self.production.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('product.rec_name', *clause[1:]),
+            ('production.rec_name', *clause[1:]),
+            ]
