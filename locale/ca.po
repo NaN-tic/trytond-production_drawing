@@ -245,3 +245,19 @@ msgstr "Esquema de producció"
 msgctxt "view:production:"
 msgid "Drawing"
 msgstr "Esquema"
+
+msgctxt "model:production.bom.drawing.line,string:"
+msgid "Production Bom Drawing Line"
+msgstr "Línia de l'esquema de la llista de materials"
+
+msgctxt "model:production.drawing,string:"
+msgid "Production Drawing"
+msgstr "Esquema de producció"
+
+msgctxt "model:production.drawing.line,string:"
+msgid "Production Drawing Line"
+msgstr "Línia de l'esquema de producció"
+
+msgctxt "model:production.drawing.position,string:"
+msgid "Production Drawing Position"
+msgstr "Posició de l'esquema de producció"
